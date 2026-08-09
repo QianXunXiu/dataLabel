@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- 演示相机图像占位图：模拟前视摄像头画面 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4a63" />
+      <stop offset="1" stop-color="#8fa3bf" />
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4a52" />
+      <stop offset="1" stop-color="#2e2e35" />
+    </linearGradient>
+  </defs>
+
+  <!-- 天空 -->
+  <rect x="0" y="0" width="1280" height="400" fill="url(#sky)" />
+  <!-- 远山 -->
+  <path d="M0 340 L180 260 L340 330 L520 240 L700 335 L880 270 L1080 340 L1280 290 L1280 400 L0 400 Z" fill="#55607a" opacity="0.7" />
+  <!-- 地面 -->
+  <rect x="0" y="400" width="1280" height="320" fill="#3c4046" />
+  <!-- 道路（梯形透视） -->
+  <polygon points="560,400 720,400 1180,720 100,720" fill="url(#road)" />
+  <!-- 车道线 -->
+  <polygon points="628,400 652,400 700,720 580,720" fill="#d8d8c8" opacity="0.85" />
+  <g fill="#e8e8d8" opacity="0.8">
+    <rect x="634" y="420" width="10" height="26" transform="skewX(-2)" />
+    <rect x="630" y="480" width="14" height="34" transform="skewX(-3)" />
+    <rect x="624" y="560" width="20" height="46" transform="skewX(-4)" />
+    <rect x="616" y="650" width="28" height="60" transform="skewX(-5)" />
+  </g>
+
+  <!-- 右侧建筑剪影 -->
+  <g fill="#2b3242">
+    <rect x="980" y="180" width="140" height="220" />
+    <rect x="1130" y="230" width="150" height="170" />
+    <rect x="900" y="260" width="70" height="140" />
+  </g>
+  <g fill="#3d475e">
+    <rect x="995" y="200" width="24" height="30" />
+    <rect x="1035" y="200" width="24" height="30" />
+    <rect x="1075" y="200" width="24" height="30" />
+    <rect x="995" y="250" width="24" height="30" />
+    <rect x="1035" y="250" width="24" height="30" />
+    <rect x="1075" y="250" width="24" height="30" />
+    <rect x="995" y="300" width="24" height="30" />
+    <rect x="1035" y="300" width="24" height="30" />
+  </g>
+
+  <!-- 左侧车辆（对应 3D 场景中的车） -->
+  <g>
+    <rect x="330" y="430" width="180" height="70" rx="12" fill="#b8433a" />
+    <rect x="355" y="395" width="120" height="50" rx="10" fill="#8f3630" />
+    <rect x="368" y="402" width="44" height="32" rx="6" fill="#c8d4e0" />
+    <rect x="420" y="402" width="44" height="32" rx="6" fill="#c8d4e0" />
+    <circle cx="370" cy="505" r="22" fill="#1c1c22" />
+    <circle cx="370" cy="505" r="9" fill="#4a4a55" />
+    <circle cx="470" cy="505" r="22" fill="#1c1c22" />
+    <circle cx="470" cy="505" r="9" fill="#4a4a55" />
+  </g>
+
+  <!-- 中间远处车辆 -->
+  <g>
+    <rect x="676" y="428" width="84" height="34" rx="7" fill="#4a6fa5" />
+    <rect x="688" y="412" width="56" height="24" rx="6" fill="#3d5c8a" />
+    <circle cx="692" cy="464" r="9" fill="#1c1c22" />
+    <circle cx="744" cy="464" r="9" fill="#1c1c22" />
+  </g>
+
+  <!-- 行人 -->
+  <g fill="#20242c">
+    <circle cx="838" cy="452" r="9" />
+    <rect x="830" y="460" width="16" height="34" rx="6" />
+    <rect x="830" y="492" width="6" height="26" />
+    <rect x="840" y="492" width="6" height="26" />
+  </g>
+
+  <!-- 右侧路灯 -->
+  <g stroke="#2a2f3a" stroke-width="6" fill="none">
+    <line x1="940" y1="640" x2="940" y2="300" />
+    <line x1="940" y1="300" x2="990" y2="300" />
+  </g>
+  <circle cx="995" cy="302" r="8" fill="#f0e6b8" />
+
+  <!-- 地面阴影 -->
+  <ellipse cx="420" cy="520" rx="120" ry="14" fill="#000" opacity="0.25" />
+  <ellipse cx="718" cy="472" rx="52" ry="8" fill="#000" opacity="0.2" />
+
+  <!-- 提示文字 -->
+  <text x="16" y="28" font-family="sans-serif" font-size="15" fill="rgba(255,255,255,0.55)">
+    DEMO CAMERA · camera-front · 1280×720
+  </text>
+  <text x="16" y="700" font-family="sans-serif" font-size="13" fill="rgba(255,255,255,0.4)">
+    演示占位图：接入真实数据时，替换 sampleRecord.ts 中的图像 URL 即可
+  </text>
+</svg>

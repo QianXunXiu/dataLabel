@@ -1,0 +1,29 @@
+{
+  "name": "@label/app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@label/business": "workspace:*",
+    "@label/common": "workspace:*",
+    "@label/toolkit-2d": "workspace:*",
+    "@label/toolkit-3d": "workspace:*",
+    "element-plus": "^2.14.4",
+    "pinia": "^4.0.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "sass": "^1.102.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vue-tsc": "^3.3.9"
+  }
+}

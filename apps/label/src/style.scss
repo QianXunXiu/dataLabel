@@ -1,0 +1,49 @@
+// 全局样式（SCSS）
+// 主题基于 element-plus 暗色主题 CSS 变量，此处仅做画布类布局的补充与微调。
+
+$bg-color: #131318;
+$font-stack: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-stack;
+  background: $bg-color;
+  color: var(--el-text-color-primary);
+  overflow: hidden;
+}
+
+// element-plus 暗色主题背景微调，与标注画布深色底色保持整体协调
+html.dark {
+  --el-bg-color: #{$bg-color};
+  --el-bg-color-overlay: #1b1b21;
+}
+
+// 工具栏/浮动层内按钮更紧凑
+.el-button + .el-button {
+  margin-left: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3a45;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

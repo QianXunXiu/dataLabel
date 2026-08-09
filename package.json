@@ -1,0 +1,19 @@
+{
+  "name": "data-label",
+  "version": "0.1.0",
+  "private": true,
+  "description": "点云融合标注平台：基于 three.js + leafer.js + Vue 3 + Vite 的 pnpm monorepo",
+  "packageManager": "pnpm@10.25.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @label/app dev",
+    "build": "pnpm -r --filter=\"./packages/*\" --filter=\"./apps/*\" build",
+    "typecheck": "pnpm -r --filter=\"./packages/*\" --filter=\"./apps/*\" typecheck",
+    "clean": "node -e \"const fs=require('fs');for(const d of ['node_modules','apps/label/node_modules','packages/toolkit-3d/node_modules','packages/toolkit-2d/node_modules','packages/common/node_modules','packages/business/node_modules']){fs.rmSync(d,{recursive:true,force:true})}\""
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
